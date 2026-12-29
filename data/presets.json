@@ -1,0 +1,14 @@
+{
+ "version": 1,
+ "label": "FormReady configurable examples; not official application requirements",
+ "quickSizesKB": [20, 50, 100, 200, 500],
+ "formats": ["image/jpeg", "image/png", "image/webp"],
+ "presets": [
+   {"id":"photo","name":"Application photo (example)","width":300,"height":400,"minKB":0,"maxKB":100,"format":"image/jpeg"},
+   {"id":"signature","name":"Signature (example)","width":300,"height":100,"minKB":0,"maxKB":30,"format":"image/jpeg"},
+   {"id":"passport","name":"35 × 45 mm portrait (300 DPI)","width":413,"height":531,"mmWidth":35,"mmHeight":45,"minKB":0,"maxKB":200,"format":"image/jpeg"},
+   {"id":"square","name":"Square portrait (example)","width":600,"height":600,"minKB":0,"maxKB":200,"format":"image/jpeg"},
+   {"id":"custom","name":"Custom requirements","width":0,"height":0,"minKB":0,"maxKB":100,"format":"any"}
+ ],
+ "limits":{"imageMB":30,"maxFiles":20,"pdfMB":20,"maxPDFPages":150,"maxPixels":16000000}
+}
